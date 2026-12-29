@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ashwathi Shivadasan, PMP</title>
-<meta name="claude:search" content="A one-page professional portfolio for an HRMS and payroll delivery professional. It covers a career summary, a flagship implementation case study, other key work, an experience timeline, skills, certifications and education. Clean two-tone layout with a payroll process strip and outcome figures, like an online CV or personal resume site.">
+<meta name="claude:search" content="A one-page professional portfolio for an HRMS and payroll delivery professional. It covers a career summary, HRMS and payroll projects, an experience timeline, skills, certifications and education. Clean two-tone layout with a payroll process strip and outcome figures, like an online CV or personal resume site.">
 <meta name="description" content="Ashwathi Shivadasan, PMP, PSM I. 13 years in software, 9 in HRMS and payroll across the GCC. Business systems analysis, implementation delivery and .NET.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -32,7 +32,7 @@ nav .wrap{display:flex;gap:18px;align-items:center;height:52px;overflow-x:auto;w
 nav b{font-family:var(--display);font-weight:600;margin-right:auto}
 nav a{color:var(--muted);text-decoration:none;font-size:.9rem}nav a:hover{color:var(--accent)}
 </style>
-<nav aria-label="Sections"><div class="wrap"><b>Ashwathi Shivadasan</b><a href="#work">Flagship project</a><a href="#more">Other work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#certs">Certifications</a><a href="#contact">Contact</a></div></nav>
+<nav aria-label="Sections"><div class="wrap"><b>Ashwathi Shivadasan</b><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#certs">Certifications</a><a href="#contact">Contact</a></div></nav>
 
 <style>
 header{padding:56px 0 44px}
@@ -88,7 +88,7 @@ header h1{font-size:clamp(2.1rem,5vw,3.1rem)}
     <div><strong>13</strong><span>years in software</span></div>
     <div><strong>9</strong><span>years in HRMS and payroll</span></div>
     <div><strong>15+</strong><span>Optimum clients customised and supported</span></div>
-    <div><strong>4K+</strong><span>employees on the flagship implementation</span></div>
+    <div><strong>4K+</strong><span>employees on the construction HRMS project</span></div>
     <div><strong>3</strong><span>GCC countries: Bahrain, KSA, Qatar</span></div>
   </div>
 </div>
@@ -107,10 +107,12 @@ header h1{font-size:clamp(2.1rem,5vw,3.1rem)}
 .outcome{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:6px;padding:14px 16px}
 .outcome strong{display:block;font-family:var(--display);font-size:1.25rem;font-variant-numeric:tabular-nums}
 .outcome span{color:var(--muted);font-size:.9rem}
+.body .proj{margin:44px 0 10px;padding-top:36px;border-top:1px solid var(--line);font-size:1.45rem}
+.body .meta{max-width:none}
 .meta{color:var(--muted);font-size:.93rem;margin:6px 0 0}
 </style>
 <section id="work"><div class="wrap sec">
-  <h2>Flagship project</h2>
+  <h2>Projects</h2>
   <div class="body">
     <h3 style="margin-top:0;font-size:1.45rem">HRMS, Time &amp; Attendance and Payroll for a GCC construction company</h3>
     <p class="meta">4,000+ employees across operational sites · Optimum HRMS · Two-year customisation · Role: Senior Programmer, then Acting Project Coordinator</p>
@@ -137,20 +139,28 @@ header h1{font-size:clamp(2.1rem,5vw,3.1rem)}
       <div class="outcome"><strong>Fewer than 10</strong><span>support tickets since go-live</span></div>
       <div class="outcome"><strong>2–3 days → ~5 hours</strong><span>accounting handover after payroll, once the API replaced a manual interface</span></div>
     </div>
-  </div>
-</div></section>
 
-<style>
-.items{display:grid;gap:22px}
-.item h3{font-size:1.1rem;margin:0 0 6px}.item p{margin:0;max-width:66ch}
-</style>
-<section id="more"><div class="wrap sec">
-  <h2>Other work</h2>
-  <div class="items">
-    <div class="item"><h3>Converted the full legacy HRMS to .NET Core</h3><p>Moved Optimum's HRMS from ASP.NET Web Forms to a .NET Core architecture with SQL Server, capturing existing business rules and adding new dashboards and worksheets. Current customers have already been upgraded to it.</p></div>
-    <div class="item"><h3>Customisation and support for 15+ clients</h3><p>Since 2018, handled client-specific requirements inside one core product: deciding with each client whether a need was already supported, could be configured, or needed a customisation, and how it would affect other clients.</p></div>
-    <div class="item"><h3>Workflow improvements</h3><p>Mapped a client's leave approval process with their HR team and removed two manual steps. Combined a multi-step Time &amp; Attendance to Payroll record transfer into a single step.</p></div>
-    <div class="item"><h3>Full-stack ERP development</h3><p>As a programmer (2018 to 2021), delivered functionality across HRMS, Time &amp; Attendance, General Ledger, Procurement and Sales, and fixed critical data, calculation and reporting defects across multiple clients.</p></div>
+    <h3 class="proj">Legacy HRMS to .NET Core, and moving clients onto it</h3>
+    <p class="meta">4 clients of different sizes live so far · Optimum HRMS · Client migration ongoing, December 2026 · Role: Senior Programmer</p>
+    <p style="margin-top:16px">I converted Optimum's HRMS from ASP.NET Web Forms to .NET Core. I am now moving existing clients onto it, working with the system admin team and the head of frontend.</p>
+    <div class="cols">
+      <div><h4>Conversion</h4><p>Moved the full legacy HRMS to a .NET Core architecture with SQL Server, capturing existing business rules and adding new dashboards and worksheets.</p></div>
+      <div><h4>Data migration and implementation</h4><p>Moved each client's data to the new system and carried out the implementation with the admin and frontend teams.</p></div>
+      <div><h4>Training</h4><p>Trained both the client's users and our internal team on the new system.</p></div>
+      <div><h4>Client communication</h4><p>Kept in touch with customers and the team to answer concerns and help them get comfortable with the change.</p></div>
+    </div>
+
+    <h3 class="proj">Appraisal module for clients of different sizes</h3>
+    <p class="meta">Live at all existing customers since 2023 · Optimum HRMS · Role: Senior Programmer</p>
+    <p style="margin-top:16px">Clients appraise their people in different ways. I built an appraisal module that supports three types: 360-degree appraisal, KPI appraisal, and custom KPI appraisal organised into sections.</p>
+
+    <h3 class="proj">Customisation and support for 15+ clients</h3>
+    <p class="meta">Since 2018 · Optimum ERP and HRMS · Bahrain, KSA and Qatar</p>
+    <p style="margin-top:16px">Handled client-specific requirements inside one core product: deciding with each client whether a need was already supported, could be configured, or needed a customisation, and how it would affect other clients.</p>
+    <div class="cols">
+      <div><h4>Workflow improvements</h4><p>Mapped a client's leave approval process with their HR team and removed two manual steps. Combined a multi-step Time &amp; Attendance to Payroll record transfer into a single step.</p></div>
+      <div><h4>Full-stack ERP development</h4><p>As a programmer (2018 to 2021), delivered functionality across HRMS, Time &amp; Attendance, General Ledger, Procurement and Sales, and fixed critical data, calculation and reporting defects across multiple clients.</p></div>
+    </div>
   </div>
 </div></section>
 
@@ -163,7 +173,7 @@ header h1{font-size:clamp(2.1rem,5vw,3.1rem)}
 <section id="experience"><div class="wrap sec">
   <h2>Experience</h2>
   <ol class="tl">
-    <li><div class="when">Jan 2021 – present · Manama, Bahrain</div><h3>Senior Programmer, Amthal Group</h3><p>Acting Project Coordinator since March 2025. HRMS, payroll and Time &amp; Attendance analysis, customisation, delivery and production support for GCC clients; delivery lead on the flagship project above.</p></li>
+    <li><div class="when">Jan 2021 – present · Manama, Bahrain</div><h3>Senior Programmer, Amthal Group</h3><p>Acting Project Coordinator since March 2025. HRMS, payroll and Time &amp; Attendance analysis, customisation, delivery and production support for GCC clients; delivery lead on the construction company project above. Now moving existing clients to the new .NET Core system.</p></li>
     <li><div class="when">Feb 2018 – Jan 2021 · Bahrain</div><h3>Programmer, Amthal Group</h3><p>Full-stack ERP development across HR, finance and supply-chain modules; requirements, scoping and UAT alongside development.</p></li>
     <li><div class="when">Apr 2017 – Aug 2017 · Bahrain</div><h3>PHP Developer, Alfajer E-promotions</h3><p>REST APIs and PHP web applications for mobile and web platforms.</p></li>
     <li><div class="when">Jan 2015 – Jan 2017 · Infopark, Kochi</div><h3>Software Engineer, Open Source, Fingent Global Solutions</h3><p>PHP client websites and database-integrated web services across concurrent projects, following structured SDLC practices.</p></li>
@@ -182,10 +192,10 @@ header h1{font-size:clamp(2.1rem,5vw,3.1rem)}
 <section id="skills"><div class="wrap sec">
   <h2>Skills</h2>
   <div class="skills">
-    <div><h3>HR and payroll domain</h3><ul class="tags"><li>Payroll</li><li>Time &amp; Attendance</li><li>Overtime and absence</li><li>Leave management</li><li>Leave and final settlement</li><li>End-of-service / gratuity</li><li>WPS</li><li>GCC labour law</li><li>Employee Self-Service</li><li>Employee lifecycle</li><li>Payroll accounting</li><li>HR reporting</li></ul></div>
+    <div><h3>HR and payroll domain</h3><ul class="tags"><li>Payroll</li><li>Time &amp; Attendance</li><li>Overtime and absence</li><li>Leave management</li><li>Leave and final settlement</li><li>End-of-service / gratuity</li><li>WPS</li><li>GCC labour law</li><li>Employee Self-Service</li><li>Employee lifecycle</li><li>Payroll accounting</li><li>HR reporting</li><li>Performance appraisal (360, KPI)</li></ul></div>
     <div><h3>Business analysis</h3><ul class="tags"><li>Requirements</li><li>Business rules</li><li>User stories</li><li>Acceptance criteria</li><li>AS-IS / TO-BE</li><li>Gap analysis</li><li>Impact analysis</li><li>Process mapping</li><li>SQL data validation</li></ul></div>
     <div><h3>Delivery</h3><ul class="tags"><li>Implementation planning</li><li>Phase planning</li><li>Scope and change control</li><li>Risk and issue tracking</li><li>UAT</li><li>Release and go-live</li><li>Client training</li><li>Production support</li><li>Agile / Scrum</li><li>Plane</li></ul></div>
-    <div><h3>Technical</h3><ul class="tags"><li>C#</li><li>.NET Core</li><li>ASP.NET Web Forms</li><li>SQL Server</li><li>REST APIs</li><li>System integration</li><li>Git</li><li>Legacy migration</li></ul></div>
+    <div><h3>Technical</h3><ul class="tags"><li>C#</li><li>.NET Core</li><li>ASP.NET Web Forms</li><li>SQL Server</li><li>REST APIs</li><li>System integration</li><li>Git</li><li>Legacy migration</li><li>Data migration</li></ul></div>
     <div class="wide"><h3>AI-assisted work</h3><p class="note">Learned through Claude Academy courses, 2026</p><ul class="tags"><li>Prompt design</li><li>Checking AI output</li><li>AI limits and risks</li><li>Responsible AI use</li><li>Task delegation to AI</li><li>Context management</li><li>Claude Code</li><li>Agentic workflows</li><li>AI-assisted code review</li><li>Workflow automation</li><li>Claude API fundamentals</li><li>Tool use and MCP concepts</li></ul></div>
   </div>
 </div></section>
